@@ -1,0 +1,14 @@
+﻿{
+  "Name": "확인",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Z6UXbZ-wrkGdd8WuBJPdBA",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/Z6UXbZ-wrkGdd8WuBJPdBA",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-23T05:59:44.5924869Z",
+  "Updated": "2026-07-23T05:59:44.5924869Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

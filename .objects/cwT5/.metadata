@@ -1,0 +1,12 @@
+﻿{
+  "Name": "ERP iU",
+  "Type": "App",
+  "Id": "cwT5VEEaCESBB9y0kb7Kbw",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/cwT5VEEaCESBB9y0kb7Kbw",
+  "Created": "2026-07-21T01:58:42.9347958Z",
+  "Updated": "2026-07-21T01:58:42.9347958Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

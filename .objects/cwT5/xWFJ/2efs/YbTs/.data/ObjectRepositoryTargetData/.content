@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mvrwUmjtgUKBWeF3tYtGQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="135, 175, 43, 29" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl name='확인' role='push button' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl automationid='btn_Cancel_Text' role='text' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='확인' /&gt;" Guid="e9d9d3d9-467b-4b7d-a7fa-f02fc55ac47f" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="115, 173, 84, 34" ElementType="Button" FuzzySelectorArgument="&lt;ctrl name='확인' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='확인' /&gt;" Guid="bcbde499-a8d0-4b94-9a06-658063b9d801" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="9, 14, 50, 16" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='ERP iU' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='ERP iU' /&gt;" Guid="4eee23c3-4519-4812-8e4d-fee82a0211cc" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4d7dd69a0ebaf5f306e63a3d385ecdd5.jpg" xmlns="">0HVfatzlFS0a5OwkGS_puOA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ERP iU",
+  "Type": "Screen",
+  "Id": "WxMn3RoLpkuRJDmFAjYSPw",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/WxMn3RoLpkuRJDmFAjYSPw",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/xWFJ-_ujFkWLnsvlqxP9yg",
+  "Created": "2026-07-21T01:58:43.0008243Z",
+  "Updated": "2026-07-21T01:58:43.0008243Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

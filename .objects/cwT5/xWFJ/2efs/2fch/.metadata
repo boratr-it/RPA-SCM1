@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Duzon.SmartIU.Container…",
+  "Type": "Element",
+  "Id": "2fchZScPdEmmA1if3eioIA",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/2fchZScPdEmmA1if3eioIA",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-21T02:44:31.7875707Z",
+  "Updated": "2026-07-21T02:44:31.7875707Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

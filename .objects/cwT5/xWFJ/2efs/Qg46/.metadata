@@ -1,0 +1,14 @@
+﻿{
+  "Name": "조건에 해당하는 내용이 없습니다.",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Qg46VfO3_U6__7yOzF0BIg",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/Qg46VfO3_U6__7yOzF0BIg",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-08-03T02:14:57.42682Z",
+  "Updated": "2026-08-03T02:14:57.42682Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "적용",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "BhRI5HSJGk-pe2LTm4XlLw",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/BhRI5HSJGk-pe2LTm4XlLw",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-23T05:48:33.9189231Z",
+  "Updated": "2026-07-23T05:48:33.9189231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

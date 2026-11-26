@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BORATR",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "mOQFpVP3bUWbr_UhkWNNtA",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/mOQFpVP3bUWbr_UhkWNNtA",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-27T04:31:54.586034Z",
+  "Updated": "2026-07-27T04:31:54.586034Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

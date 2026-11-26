@@ -1,0 +1,13 @@
+﻿{
+  "Name": "20260720",
+  "Type": "Element",
+  "Id": "0sPwkPVn_EyXv_4zQX7Xxg",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/0sPwkPVn_EyXv_4zQX7Xxg",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-23T04:46:55.1245946Z",
+  "Updated": "2026-07-23T04:46:55.1245946Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

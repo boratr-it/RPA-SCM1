@@ -1,0 +1,6 @@
+{
+  "Name": "미착정산배부",
+  "ProjectType": "Process",
+  "Description": "빈 프로세스",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text searchWord(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "_YgezpueHkemqTA7NdRhaA",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/_YgezpueHkemqTA7NdRhaA",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-21T02:06:01.9152366Z",
+  "Updated": "2026-07-21T02:06:01.9152366Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

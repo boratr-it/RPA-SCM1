@@ -1,0 +1,13 @@
+﻿{
+  "Name": "셀",
+  "Type": "Element",
+  "Id": "UD5NV9OAHkS37y1TYwn8Vw",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/UD5NV9OAHkS37y1TYwn8Vw",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-23T05:57:45.5683552Z",
+  "Updated": "2026-07-23T05:57:45.5683552Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

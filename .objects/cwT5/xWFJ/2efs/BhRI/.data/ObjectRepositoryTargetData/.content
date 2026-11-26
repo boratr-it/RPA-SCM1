@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MTuX_Aoc_02sPjRLefj2-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="419, 315, 78, 24" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='P_TR_DISTRIBU' /&gt;&lt;wnd ctrlname='mDataArea' /&gt;&lt;wnd ctrlname='_tlayMain' /&gt;&lt;wnd aaname='확정상태' cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='oneGrid2' /&gt;&lt;wnd aaname='확정상태' cls='WindowsForms10.Window.*' idx='5' /&gt;&lt;wnd ctrlname='oneGridItem4' /&gt;&lt;wnd ctrlname='bpPanelControl10' /&gt;&lt;wnd ctrlname='btn정산일적용' /&gt;" Guid="940e7170-57b5-4680-a517-bb2e3efd1f84" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ad2432354d0bf0e483d20cf512051bb3.jpg" xmlns="">0sHEQnF_-g0i7XRsdweMebQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

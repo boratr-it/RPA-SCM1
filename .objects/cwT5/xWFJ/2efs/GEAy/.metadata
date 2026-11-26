@@ -1,0 +1,14 @@
+﻿{
+  "Name": "editable text tt1",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "GEAyjR6tZ0aCUXNVxW5NLQ",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/GEAyjR6tZ0aCUXNVxW5NLQ",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-22T01:09:32.6079388Z",
+  "Updated": "2026-07-22T01:09:32.6079388Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

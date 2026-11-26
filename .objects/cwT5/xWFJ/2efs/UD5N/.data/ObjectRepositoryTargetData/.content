@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Unm4AO0sGUCt0PEeILQbnQ" Reference="CIBIiZcdSEG37ROKkOvzkQ/UD5NV9OAHkS37y1TYwn8Vw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="143, 402, 44, 25" ElementType="Cell" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;wnd ctrlname='P_TR_DISTRIBU' /&gt;&lt;wnd ctrlname='mDataArea' /&gt;&lt;wnd ctrlname='_tlayMain' /&gt;&lt;wnd ctrlname='splitContainer1' /&gt;&lt;wnd ctrlname='m_pnlGrid1' /&gt;&lt;wnd ctrlname='_flexH' /&gt;&lt;ctrl name='&quot; &amp; rowIndex.ToString &amp; &quot;' role='row' /&gt;&lt;ctrl name='S' role='cell' /&gt;&quot;]" Guid="0b1bd5cd-a981-4c0a-9acb-15373f2f9686" ScopeSelectorArgument="&lt;wnd app='neoweb.exe' cls='HwndWrapper*' title='ERP iU' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="78e5c805884c9bf5b8eec46935dbbaa8.jpg" xmlns="">0YYTxCEmSs0ujAv6-_6gFrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

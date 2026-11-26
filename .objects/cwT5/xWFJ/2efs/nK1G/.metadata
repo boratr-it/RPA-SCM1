@@ -1,0 +1,14 @@
+﻿{
+  "Name": "정산처리",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "nK1GIA6VpUGSR19AlGXx-Q",
+  "Reference": "CIBIiZcdSEG37ROKkOvzkQ/nK1GIA6VpUGSR19AlGXx-Q",
+  "ParentRef": "CIBIiZcdSEG37ROKkOvzkQ/2efsjaamN0mHXFfeB4XB0Q",
+  "Created": "2026-07-23T05:49:11.857739Z",
+  "Updated": "2026-07-23T05:49:11.857739Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
